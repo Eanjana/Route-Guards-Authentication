@@ -1,1 +1,86 @@
-/* You can add global styles to this file, and also import other style files */
+// FONT
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+}
+
+h1 {
+  text-align: center;
+  letter-spacing: 0.5px;
+  color: #fbbf24;
+}
+
+
+//home component
+
+.page-card {
+  background-color: #111827;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  margin-top: 20px;
+}
+
+//links
+a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 500;
+  margin-right: 10px;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+
+// Button style
+
+button {
+  background: linear-gradient(135deg, #22c55e, #16a34a); // green gradient
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 20px;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+
+//dashboard
+
+.badge {
+  display: inline-block;
+  background: #7c3aed; // violet
+  color: white;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
